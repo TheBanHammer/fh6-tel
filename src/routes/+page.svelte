@@ -1,20 +1,20 @@
 <script lang="ts">
   import { onMount, onDestroy } from 'svelte';
-  import { isDesktop } from '$lib/ipc';
-  import { startTelemetryListener, replay } from '$lib/stores/telemetry';
-  import { loadSettings, settings, saveSettings } from '$lib/stores/sessions';
-  import TopBar from '$lib/components/TopBar.svelte';
-  import CompassBar from '$lib/components/CompassBar.svelte';
-  import CenterPanel from '$lib/components/CenterPanel.svelte';
-  import TireWidget from '$lib/components/TireWidget.svelte';
-  import LiveTrackMap from '$lib/components/LiveTrackMap.svelte';
-  import FloatingPanel from '$lib/components/FloatingPanel.svelte';
-  import LapBar from '$lib/components/LapBar.svelte';
-  import SessionDrawer from '$lib/components/SessionDrawer.svelte';
-  import SessionViewer from '$lib/components/SessionViewer.svelte';
-  import ReplayBar from '$lib/components/ReplayBar.svelte';
-  import SettingsModal from '$lib/components/SettingsModal.svelte';
-  import type { SessionRow } from '$lib/types';
+  import { isDesktop } from '#lib/ipc.ts';
+  import { startTelemetryListener, replay } from '#lib/stores/telemetry.ts';
+  import { loadSettings, settings, saveSettings } from '#lib/stores/sessions.ts';
+  import TopBar from '#lib/components/TopBar.svelte';
+  import CompassBar from '#lib/components/CompassBar.svelte';
+  import CenterPanel from '#lib/components/CenterPanel.svelte';
+  import TireWidget from '#lib/components/TireWidget.svelte';
+  import LiveTrackMap from '#lib/components/LiveTrackMap.svelte';
+  import FloatingPanel from '#lib/components/FloatingPanel.svelte';
+  import LapBar from '#lib/components/LapBar.svelte';
+  import SessionDrawer from '#lib/components/SessionDrawer.svelte';
+  import SessionViewer from '#lib/components/SessionViewer.svelte';
+  import ReplayBar from '#lib/components/ReplayBar.svelte';
+  import SettingsModal from '#lib/components/SettingsModal.svelte';
+  import type { SessionRow } from '#lib/types.ts';
 
   let showSessions = $state(false);
   let showSettings = $state(false);

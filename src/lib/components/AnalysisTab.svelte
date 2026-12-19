@@ -2,8 +2,8 @@
   import { onDestroy } from 'svelte';
   import uPlot from 'uplot';
   import 'uplot/dist/uPlot.min.css';
-  import type { TelemetryPacket, SessionLap } from '$lib/types';
-  import { splitLaps, buildLapChips, metricGroups, buildChart, LAP_PALETTE } from '$lib/analysis';
+  import type { TelemetryPacket, SessionLap } from '#lib/types.ts';
+  import { splitLaps, buildLapChips, metricGroups, buildChart, LAP_PALETTE } from '#lib/analysis.ts';
 
   let {
     packets,

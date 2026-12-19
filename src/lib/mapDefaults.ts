@@ -1,4 +1,4 @@
-import type { AppSettings } from '$lib/types';
+import type { AppSettings } from '#lib/types.ts';
 
 // Built-in map preset. The Forza Horizon 6: Japan tiles are fetched by
 // scripts/download-map-tiles.mjs and bundled into the build, served same-origin

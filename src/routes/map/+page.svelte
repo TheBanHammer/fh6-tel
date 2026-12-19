@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onMount, onDestroy } from 'svelte';
-  import MapPanel from '$lib/components/MapPanel.svelte';
-  import { loadSettings, settings } from '$lib/stores/sessions';
-  import type { TelemetryPacket } from '$lib/types';
+  import MapPanel from '#lib/components/MapPanel.svelte';
+  import { loadSettings, settings } from '#lib/stores/sessions.ts';
+  import type { TelemetryPacket } from '#lib/types.ts';
 
   type MapState = {
     type: 'map-state';

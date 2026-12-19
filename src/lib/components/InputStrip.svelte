@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { packet } from '$lib/stores/telemetry';
+  import { packet } from '#lib/stores/telemetry.ts';
 
   let pkt = $derived($packet);
 

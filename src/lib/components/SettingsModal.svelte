@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { settings, saveSettings } from '$lib/stores/sessions';
+  import { settings, saveSettings } from '#lib/stores/sessions.ts';
   import MapCalibrator from './MapCalibrator.svelte';
-  import type { AppSettings } from '$lib/types';
+  import type { AppSettings } from '#lib/types.ts';
 
   let { onClose }: { onClose: () => void } = $props();
 

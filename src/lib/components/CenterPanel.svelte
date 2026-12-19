@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { displayPacket, speedMph, speedKph, rpmPercent } from '$lib/stores/telemetry';
+  import { displayPacket, speedMph, speedKph, rpmPercent } from '#lib/stores/telemetry.ts';
   import AttitudeIndicator from './AttitudeIndicator.svelte';
   import SteeringIndicator from './SteeringIndicator.svelte';
 

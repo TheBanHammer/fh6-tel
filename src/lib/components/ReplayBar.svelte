@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onDestroy } from 'svelte';
-  import { replay, exitReplay } from '$lib/stores/telemetry';
+  import { replay, exitReplay } from '#lib/stores/telemetry.ts';
 
   const SPEEDS = [0.5, 1, 2, 4];
   let timer: ReturnType<typeof setInterval> | null = null;
