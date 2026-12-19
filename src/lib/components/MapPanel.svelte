@@ -2,9 +2,9 @@
   import { onMount, onDestroy } from 'svelte';
   import type { Map as LMap, TileLayer, LayerGroup, Marker } from 'leaflet';
   import TrackMap from './TrackMap.svelte';
-  import { effectiveMapConfig } from '$lib/mapDefaults';
-  import { xyzSimpleCRS } from '$lib/mapCrs';
-  import type { TelemetryPacket, AppSettings } from '$lib/types';
+  import { effectiveMapConfig } from '#lib/mapDefaults.ts';
+  import { xyzSimpleCRS } from '#lib/mapCrs.ts';
+  import type { TelemetryPacket, AppSettings } from '#lib/types.ts';
 
   let {
     points,

@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { packet, replay } from '$lib/stores/telemetry';
-  import { settings } from '$lib/stores/sessions';
+  import { packet, replay } from '#lib/stores/telemetry.ts';
+  import { settings } from '#lib/stores/sessions.ts';
   import MapPanel from './MapPanel.svelte';
-  import type { TelemetryPacket } from '$lib/types';
+  import type { TelemetryPacket } from '#lib/types.ts';
 
   let livePosition = $state<TelemetryPacket | null>(null);
   let bc = $state<BroadcastChannel | null>(null);

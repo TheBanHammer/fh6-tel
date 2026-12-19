@@ -1,11 +1,11 @@
 <script lang="ts">
   import { onMount, onDestroy } from 'svelte';
   import type { Map as LMap } from 'leaflet';
-  import { packet } from '$lib/stores/telemetry';
-  import { settings, saveSettings } from '$lib/stores/sessions';
-  import { effectiveMapConfig, FH6_JAPAN } from '$lib/mapDefaults';
-  import { xyzSimpleCRS } from '$lib/mapCrs';
-  import type { AppSettings } from '$lib/types';
+  import { packet } from '#lib/stores/telemetry.ts';
+  import { settings, saveSettings } from '#lib/stores/sessions.ts';
+  import { effectiveMapConfig, FH6_JAPAN } from '#lib/mapDefaults.ts';
+  import { xyzSimpleCRS } from '#lib/mapCrs.ts';
+  import type { AppSettings } from '#lib/types.ts';
 
   let { onClose }: { onClose: () => void } = $props();
 

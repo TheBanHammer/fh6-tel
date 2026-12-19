@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { TelemetryPacket } from '$lib/types';
+  import type { TelemetryPacket } from '#lib/types.ts';
 
   // Presentational only. Draws the driven line from world position (X = east,
   // Z = north). Z is flipped so north points up in SVG space.

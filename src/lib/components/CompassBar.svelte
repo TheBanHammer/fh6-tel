@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { displayPacket } from '$lib/stores/telemetry';
+  import { displayPacket } from '#lib/stores/telemetry.ts';
 
   let pkt = $derived($displayPacket);
   let headingDeg = $derived(pkt ? ((pkt.yaw * 180 / Math.PI) % 360 + 360) % 360 : 0);

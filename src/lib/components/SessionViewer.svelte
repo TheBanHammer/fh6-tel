@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { loadSessionPackets, loadSessionLaps, renameSession, setSessionBookmark, settings } from '$lib/stores/sessions';
-  import { startReplay } from '$lib/stores/telemetry';
-  import { carName } from '$lib/car-name';
-  import type { TelemetryPacket, SessionRow, SessionLap } from '$lib/types';
+  import { loadSessionPackets, loadSessionLaps, renameSession, setSessionBookmark, settings } from '#lib/stores/sessions.ts';
+  import { startReplay } from '#lib/stores/telemetry.ts';
+  import { carName } from '#lib/car-name.ts';
+  import type { TelemetryPacket, SessionRow, SessionLap } from '#lib/types.ts';
   import MapPanel from './MapPanel.svelte';
   import AnalysisTab from './AnalysisTab.svelte';
 

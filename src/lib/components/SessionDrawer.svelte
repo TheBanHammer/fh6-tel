@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { sessions, loadSessions, deleteSession, clearAllSessions, setSessionBookmark } from '$lib/stores/sessions';
-  import { carName } from '$lib/car-name';
-  import type { SessionRow } from '$lib/types';
+  import { sessions, loadSessions, deleteSession, clearAllSessions, setSessionBookmark } from '#lib/stores/sessions.ts';
+  import { carName } from '#lib/car-name.ts';
+  import type { SessionRow } from '#lib/types.ts';
 
   let { onClose, onOpen }: { onClose: () => void; onOpen: (s: SessionRow) => void } =
     $props();

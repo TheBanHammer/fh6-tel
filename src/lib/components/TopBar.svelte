@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { ipc } from '$lib/ipc';
-  import { isConnected, displayPacket } from '$lib/stores/telemetry';
-  import { carName } from '$lib/car-name';
-  import { CAR_CLASS_LABELS, DRIVETRAIN_LABELS } from '$lib/types';
+  import { ipc } from '#lib/ipc.ts';
+  import { isConnected, displayPacket } from '#lib/stores/telemetry.ts';
+  import { carName } from '#lib/car-name.ts';
+  import { CAR_CLASS_LABELS, DRIVETRAIN_LABELS } from '#lib/types.ts';
 
   let { useMph = true, onSettings, onSessions, tiresVisible = true, mapEnabled = false, mapPoppedOut = false, onToggleTires, onToggleMap }: {
     useMph: boolean;

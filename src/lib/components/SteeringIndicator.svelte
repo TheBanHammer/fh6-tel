@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { displayPacket } from '$lib/stores/telemetry';
+  import { displayPacket } from '#lib/stores/telemetry.ts';
 
   let pkt = $derived($displayPacket);
   let steerNorm = $derived((pkt?.steer ?? 0) / 127);
