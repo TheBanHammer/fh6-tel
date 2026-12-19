@@ -13,7 +13,10 @@
 # Built on Debian bullseye (glibc 2.31) for broad compatibility.
 
 # ---------- Stage 1: build the SvelteKit frontend ----------
-FROM node:20-bullseye AS frontend
+# Node 24 LTS (Node 20 is end-of-life; SvelteKit 3 needs >= 22.17). The
+# frontend output is static, so this stage's Debian release doesn't affect the
+# glibc compatibility of the runtime image below.
+FROM node:24-bookworm AS frontend
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
